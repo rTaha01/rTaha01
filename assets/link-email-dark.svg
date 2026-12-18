@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="44" viewBox="0 0 200 44" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<style>@keyframes g{0%,100%{opacity:.55}50%{opacity:1}}.g{animation:g 2.4s infinite}</style>
+<rect x="0.5" y="0.5" width="199" height="43" rx="8" fill="#0d1117" stroke="#30363d"/>
+<rect class="g" x="14" y="14" width="16" height="16" rx="3" fill="#39d353"/>
+<text x="42" y="27" font-size="14" font-weight="700" fill="#e6edf3">Email</text></svg>
